@@ -1,0 +1,6 @@
+def compare_policies(text1, text2):
+    return {
+        "Similarity": "Partial",
+        "Common Themes": ["Governance", "Public Welfare"],
+        "Differences": ["Scope", "Target beneficiaries"]
+    }

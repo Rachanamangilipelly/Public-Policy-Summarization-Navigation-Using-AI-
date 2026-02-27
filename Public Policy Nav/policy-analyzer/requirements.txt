@@ -1,0 +1,9 @@
+streamlit
+ollama
+pytesseract
+pdf2image
+Pillow
+pandas
+python-docx
+PyMuPDF
+reportlab
